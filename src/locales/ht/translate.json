@@ -1,0 +1,170 @@
+{
+    "translations": {
+        
+        "navbarMenu" :{
+            "home" : "Home",
+            "about" : "À Propos",
+            "skills" : "Competans",
+            "experiences" : "Experyans",
+            "services" : "Sevis",
+            "portfolio" : "Portfolio",
+            "contact" : "Contact"
+        },
+        "menuLanguage" :{
+            "home" : "Home",
+            "language" : "Lang"
+        },
+        "home" : {
+            "hi" : "Sali, Mwen se ",
+            "name" : "Louis Samuel",
+            "belief" : "Mwen kwe nan ",
+            "YESHUA": "YESHUA",
+            "bibleVerse" : "Verse Biblik",
+            "follow" : "Suiv mwen"
+        },
+        "spinner" : {
+            "welcome": "Un instan! Tout karaktè ap chaje"
+        },
+        "about" : {
+            "title" : "Sou mwen",
+            "subTitle" : "Yon ti kras sou tèt mwen:",
+            "descriptionP1" : "Bonjou, mwen se Samuel Louis, mwen te travay kòm Sèvè/Barman nan ",
+            "descriptionP2" : "Anplis devwa Bartending, mwen te souvan rele pou sèvi kliyan etranje, sitou akòz etablisman mwen an ak lang ak kominike ak moun. Apre twazan edmi mwen deside chanje okipasyon mwen an konsa mwen te kòmanse yon IT. estaj nan yon konpayi telekominikasyon",
+            "descriptionP3" : "Lè sa a, vini pandemi COVID-19 ... Kounye a gradye kòm yon jeni lojisyèl ak sou fini nan jeni òdinatè nan ",
+            "descriptionP4" : "Mwen ap travay kòm yon devlopè fullstack nan yon konpayi telekominikasyon. ",
+            "descriptionP5" : "Mwen ap chèche travay endependan. Mwen gen yon espesyalizasyon tou nan konsepsyon sit entènèt, konsepsyon app, konsa mwen ka konsepsyon ak bati sit entènèt ou a nan grafouyen. Mwen sèten ke ou pa pral regrèt si ou ta renmen. travay ansanm sou pwochen pwojè ou oswa ki deja egziste, ou kapab ",
+            "descriptionP6" : "Mwen sòtan, devwe, ak ouvè-espri. Mwen jwenn moun ak ajiste nan chanjman ak fasilite. Mwen kwè ke yon moun ta dwe travay sou devlope konpetans pwofesyonèl yo ak aprann nouvo bagay tout tan ",
+            
+            "descriptionP7" : "Mwen pasyone jwe echèk, ",
+            "subTitle2" : "Sa mwen fè nan tan lib mwen an: ",
+            "moreAbout" : "Plis sou mwen",
+            "descriptionP8" : "Mwen pasyone nan jwe echèk, randone foutbòl, vole, li kèk liv, pase ak kèk zanmi, etidye. Mwen menm mwen li Bib la, men se pa sèlman nan tan lib mwen.",
+            "hobbies" : "Ki sa ki pastan ou pi renmen yo?",
+            "descriptionP9" : "Mwen renmen eksplore nouvo vil, pran foto",
+           
+            "bigText1" : "Devlopè Fullstack",
+            "bigText2" : "Konsepsyon UI / UX",
+            "bigText3" : "Web Designer & Devlopè",
+            "bigText4" : "Livre bon kalite travay",
+            "bigText5" : "Mwen se ko-finansman ",
+            "aboutMeBtn" : "Ann Pale",
+            "aboutMeCv" : "Telechaje CV",
+            "aboutBtnCv" : " En Creole",
+            "contactBtn" : "Ann Pale",
+            "college" : "INFNET, Rio de Janeiro ",
+            "aboutMeCity" : "Rio de Janeiro",
+            "sampeurs" : "SAMPEUR'S",
+            "contact" : "Kontakte m",
+            "mundivox" : "MUNDIVOX ",
+            "marriott" : "Marriott Hotel "
+        },
+        "skills" : {
+            "title" : "Konpetans",
+            "subTitle" : "Konpetans ak nivo teknik mwen",
+            "frontend" : "Développè frontend",
+            "backend" : "Développè backend",
+            "designer" : "Designer",
+            "languages" : "Lang",
+            "otherSkills" : "Sa m'ap aprann",
+            "newSkills" : "Nouvo Konpetans",
+            "creol" : "Kreyòl",
+            "spanish" : "Panyòl",
+            "franse" : "Franse",
+            "english" : "Angle",
+            "portugues" : "pòtigè",
+            "internet" : "Entènèt dè objè",
+            "data" : "Syans dè done",
+            "machine" : "Aprantisaj otomatik"
+        },
+        "experiences" : {
+            "description" : "deskripsyon experiences",
+            "subtitle" : "Ann konstwi yon bagay gwo...",
+            "letTalk": "Ann konstwi yon bagay gwo...",
+            "webDeveloper": "Mwen ka bati sit entènèt ou oswa modifye, mete ajou sit entènèt ki egziste deja yo dapre bezwen ou oswa espesifikasyon ou yo. Mwen kapab tou enkli layout sit entènèt li yo, ansanm ak kad yo itilize pou delivre kontni an ki pral parèt sou sit ou a. .",
+            "webDesign": "Mwen ka ede w ide, defini solisyon egzat pou konsepsyon wireframes hi-fi egzat, mockups, itilizasyon, fonksyon, e menm mak ak maketing. Kreye koule ak estrikti sit entènèt la. Rann yon minimòm solid pou sit entènèt ou a. oswa fè sit entènèt ki egziste deja ou an gade byen ak konsepsyon entwisyon pou vizitè yo navige fasil.",
+            "appDeveloper": "Mwen ka ede w ide nan grafouyen oswa modifye, aktyalize Aplikasyon ki egziste deja ou a selon bezwen ou yo. Fè chwa stilistik soti nan koulè ak polis tou itilize konsèpteur chwa baz sou rechèch itilizatè yo ak fidbak nan eksperyans mwen fè aplikasyon ou a sanble bèl. epi li fasil pou itilize.",
+            "appDesign": "Mwen ka ede w ide, defini solisyon egzat pou konsepsyon egzat wireframes hi-fi, mockups, itilizasyon, fonksyon, e menm mak ak maketing. Kreye koule ak estrikti smartphones ak tablèt yo. Rann yon minimòm solid pou ou. Aplikasyon oswa fè aplikasyon ou ki egziste deja parèt bon ak konsepsyon entwisyon pou vizitè yo navige fasil.",
+            "titleWebdeveloper" : "Devlopè entènèt",
+            "titleWebDesign" : "Web Designer",
+            "titleAppDeveloper" : "Devlopè aplikasyon",
+            "titleAppDesign" : "App Design",
+            "btns": "Demann pwojè"
+        },
+        "services" : {
+            "title" : "Eksperyans",
+            "subTitle" : "Eksperyans",
+            "designer" : "Designer ak pwomotè entènèt",
+            "frontend" : "Devlope entèfas la",
+            "backend" : "Devlope backend la",
+            "barman" : "Swater/Barman",
+            "professionalHistory" : "ISTWA PWOFESYONÈL",
+            "academicAducation" : "FÒMASYON AKADEMIK",
+            "marriottHotel" : "Marriott Olympic Park Hotel - Bartender",
+            "marriottHotelDate" : "(06/2016 jiska 11/2019 - 11/2020 rive )",
+            "mundivox" : "MUNDIVOX - Estaj",
+            "mundivoxDate" : "(02/2020 jiska 04/2020)",
+            "sheraton" : "Sheraton Grand Rio/Marriott - Attendant",
+            "sheratonDate" : "11/2020 rive 03/2021",
+            "telecall" : "Telecall - Full Stack Developer",
+            "telecallDate" : "Jiska jodi a",
+            "windsorSchool" : "Lekòl Windsor - Bartender",
+            "windsorSchoolDate" : "2016",
+            "levelingCourses" : "Kou nivo enfòmatik - Udemy",
+            "levelingCoursesDate" : "Nan tan lib mwen an",
+            "computerEngineering" : "Lojisyèl/Engineering - Instituto INFNET",
+            "computerEngineeringDate" : "(07/2016 jiska jodi a)"
+        },
+        "portfolio" : {
+            "title" : "Portfolio",
+            "subTitle" : "Portfolio",
+            "csharpProject" : "Pwojè C-Sharp",
+            "csharpProjectDes" : "C-Sharp Microservices Project...",
+            "goLangProject" : "Pwojè GoLang",
+            "goLangProjectDes" : "Pwojè mikwosèvis nan GoLang...",
+            "pythonProject" : "Python IoT Pwojè",
+            "pythonProjectDes" : "Iot ak pwojè syans done lè l sèvi avèk lang Python.",
+            "androidProject" : "Pwojè Android",
+            "androidProjectDes" : "Pwojè yon aplikasyon tèmostat sou Android lè l sèvi avèk lang Java.",
+            "frontEndProject" : "Pwojè Front End",
+            "fronEndProjectDes" : "Pwojè frontend lè l sèvi avèk HTML, CSS, React ak kèk bibliyotèk tankou boostrap...",
+            "prototypingProject" : "Pwojè Pwototip",
+            "prototypingProjectDes" : "Pwototip yon sit entènèt ak yon pwojè aplikasyon..."
+        },
+        "contact" : {
+            "title" : "Kontakte'm",
+            "description" : "deskripsyon contak",
+            "description1" : "Nou kapab pale de sit entènèt ou a. voye yon mesaj pou mwen epi mwen pral kontakte ou yon jou ouvrab.",
+            "description2" : "Ann travay pou kreye pwojè ou a nan grafouyen oswa repare li, ki pral pran sèvo ou soti nan fab nan...",
+            "description3" : "Mwen disponib pou travay endependan. Konekte avè m 'pa telefòn: +552198772-2151 oswa imèl: sampeur4life1@gmail.com",
+            "contactEmail" : "Voye yon Mesaj",
+            "contactWhatsapp" : "Voye yon Mesaj sou Whatsapp",
+            "requiredMessenger" : "Voye yon mesaj sou Messenger"
+        },
+        "contactForm" : {
+            "title" : "Kontakte m",
+            "selectedOption" : "-- Tanpri chwazi yon opsyon --",
+            "optionFeedback" : "Voye yon Feedback",
+            "optionResume" : "Voye rezime",
+            "optionAppDeveloper" : "Devlopè aplikasyon",
+            "optionAppDesign" : "App Design",
+            "optionwebDeveloper" : "Devlopè entènèt",
+            "optionWebDesign" : "Konsepsyon entènèt",
+            "optionOther" : "Lòt",
+            "placeholderName" : "Non",
+            "placeholderSurname" : "Ti non",
+            "placeholderEmail" : "Imèl",
+            "placeholderPhone" : "Telefòn",
+            "placeholderMessage" : "Mesaj",
+            "terms" : "Mwen te li epi mwen dakò ak ",
+            "conditions" : "tèm e kondisyon",
+            "requiredField" : "Kan obligatwa",
+            "sumit" : "Some",
+            "reset" : "Reset",
+            "sendEmail" : "Voye yon Imèl"
+
+        },
+        "footer" : {
+            "description" : "deskripsyon pye"
+        }       
+    }
+}

@@ -1,0 +1,219 @@
+{
+    "translations": {
+        
+        "navbarMenu" :{
+            "home" : "Home",
+            "about" : "Sobre",
+            "skills" : "Habilidades",
+            "experiences" : "Experiencias",
+            "services" : "Servicios",
+            "portfolio" : "Portfolio",
+            "contact" : "Contáctame"
+        },
+        "menuLanguage" :{
+            "home" : "Home",
+            "language" : "Idiomas"
+        },
+        "home" : {
+            "hi" : "Olá, Yo soy",
+            "name" : "Samuel Louis",
+            "belief" : "Creio em ",
+            "YESHUA": "YESHUA",
+            "bibleVerse" : "bible verse",
+            "follow" : "Sígame"
+        },
+        "spinner" : {
+            "welcome": "¡Esperar! Todos los personajes se están cargando."
+        },
+        "about" : {
+            "title": "Acerca de mí",
+            "subTitle" : "Un poco sobre mí:",
+            "descriptionP1" : "Hola, soy Samuel Louis, trabajé como mesero/cantinero en ",
+            "descriptionP2": "Además de las tareas de barman, me llamaban con frecuencia para atender a clientes extranjeros, principalmente debido a mi facilidad con los idiomas y la comunicación con la gente. Después de tres años y medio, decidí cambiar mi ocupación, así que comencé una TI prácticas en una empresa de telecomunicaciones",
+            "descriptionP3" : "luego viene la pandemia de COVID-19... Ahora se graduó como ingeniero de software y está a punto de terminar en ingeniería informática en ",
+            "descriptionP4": "Estoy trabajando como desarrollador tonto en una empresa de telecomunicacione.",
+            "descriptionP5" : "Estoy buscando trabajo freelance. También tengo especialización en diseño web, diseño de aplicaciones, así que puedo diseñar y construir tu sitio web desde cero. Estoy seguro de que no te arrepentirás si quieres trabajar juntos en su proyecto siguiente o existente, puede ",
+            "descriptionP6" : "Soy extrovertido, dedicado y de mente abierta. Me comunico con las personas y me adapto a los cambios con facilidad. Creo que una persona debe trabajar en el desarrollo de sus habilidades profesionales y aprender cosas nuevas todo el tiempo ",
+            
+            "descriptionP7": "Me apasiona jugar al ajedrez",
+            "subTitle2" : "Lo que hago en mi tiempo libre: ",
+            "moreAbout" : "Más sobre mí",
+            "descriptionP8" : "Me apasiona jugar al ajedrez, hacer senderismo, fútbol, voleibol, leer algunos libros, salir con algunos amigos, estudiar. También leo la Biblia, pero no solo en mi tiempo libre.",
+            "hobbies": "¿Cuáles son tus pasatiempos favoritos?",
+            "descriptionP9" : "Me encanta explorar nuevas ciudades, tomar fotografías",
+           
+            "bigText1": "Desarrollador de pila completa",
+            "bigText2": "Diseño de interfaz de usuario/UX",
+            "bigText3" : "Diseñador y desarrollador web",
+            "bigText4" : "Entregando trabajo de calidad",
+            "bigText5": "Soy el cofinanciador de ",
+            "aboutMeBtn": "Hablemos",
+            "aboutMeCv" : "Descargar CV",
+            "aboutBtnCv" : " En Español",
+            "contactBtn" : "Hablemos",
+            "college" : "INFNET, Rio de Janeiro ",
+            "aboutMeCity" : "Río de Janeiro",
+            "sampeurs" : "SAMPEUR'S",
+            "contacto" : "Contáctame",
+            "mundivox" : "MUNDIVOX",
+            "Marriott": "Hotel Marriott"
+        },
+        "skills" : {
+            "title" : "Habilidades",
+            "subTitle" : "Mis habilidades y nivel técnico",
+            "frontend" : "Desenvolvedor front-end",
+            "backend" : "Desenvolvedor back-end",
+            "designer" : "Designer",
+            "languages" : "Idiomas",
+            "otherSkills" : "Estoy aprendiendo",
+            "newSkills" : "Nuevas Habilidades",
+            "creol" : "Criollo",
+            "spanish" : "Español",
+            "french" : "Francés",
+            "english" : "Inglés",
+            "portugues" : "Portugueses",
+            "internet" : "Internet de las Cosas",
+            "data" : "Ciencia de los datos",
+            "machine" : "Aprendizaje automático"
+        },
+        "experiences" : {
+            "title" : "Experiencias",
+            "subTitle" : "Experiencias",
+            "designer" : "Diseñador y desarrollador web",
+            "frontend" : "Desarrollando el frontend",
+            "backend" : "Desarrollando el backend",
+            "barman" : "Camarero/Barman",
+            "historialprofesional" : "HISTORIAL PROFESIONAL",
+            "academicAducation" : "FORMACIÓN ACADÉMICA",
+            "marriottHotel" : "Marriott Olympic Park Hotel - Camarero",
+            "marriottHotelDate" : "(06/2016 al 11/2019 - 11/2020 al )",
+            "mundivox" : "MUNDIVOX - Prácticas",
+            "mundivoxDate" : "(02/2020 al 04/2020)",
+            "sheraton" : "Sheraton Grand Rio/Marriott - Asistente",
+            "sheratonDate": "11/2020 al 03/2021",
+            "telecall" : "Telecall - Desarrollador de pila completa",
+            "telecallDate" : "Hoy",
+            "windsorSchool" : "Escuela de Windsor - Camarero",
+            "windsorSchoolDate": "2016",
+            "levelingCourses" : "Cursos de nivelación de computación - Udemy",
+            "levelingCoursesDate" : "En mi tiempo libre",
+            "computerEngineering" : "Ingeniería de Software/Informática - Instituto INFNET",
+            "computerEngineeringDate": "(07/2016 hasta hoy)"
+        },
+        "services" : {
+            "description" : " Descrição experiences es",
+            "subtitle" : "Construyamos algo grandioso...",
+            "letTalk": "Construyamos algo grandioso...",
+            "webDeveloper": "Puedo construir su sitio web o modificar, actualizar sus sitios web existentes de acuerdo con sus necesidades o sus especificaciones. También puedo incluir su diseño de sitios web, así como los marcos utilizados para entregar el contenido que se mostrará en su sitio .",
+            "webDesign": "Puedo ayudarlo a idear, definir las soluciones exactas para el diseño preciso de wireframes de alta fidelidad, maquetas, usabilidad, función e incluso marca y marketing. Crear el flujo y la estructura del sitio web. Renderizar mínimamente viable para su sitio web. o haga que su sitio web existente se vea bien con un diseño intuitivo para que los visitantes naveguen fácilmente",
+            "appDeveloper": "Puedo ayudarlo a idear desde cero o modificar, actualizar su aplicación existente de acuerdo con sus necesidades. Tome decisiones estilísticas, desde colores hasta fuentes, también use las opciones de los diseñadores basadas en la investigación de los usuarios y los comentarios de mis experiencias para que su aplicación se vea bien y es fácil de usar.",
+            "appDesign": "Puedo ayudarlo a idear, definir las soluciones exactas para el diseño preciso de wireframes de alta fidelidad, maquetas, usabilidad, función e incluso marca y marketing. Cree el flujo y la estructura de los teléfonos inteligentes y las tabletas. Renderice mínimamente viable para su App. o haga que su aplicación existente se vea bien con un diseño intuitivo para que los visitantes naveguen fácilmente",
+            "titleWebdeveloper" : "Desarrollador web",
+            "titleWebDesign" : "Diseñador web",
+            "titleAppDeveloper" : "Desarrollador de aplicaciones",
+            "titleAppDesign" : "Diseño de aplicaciones",
+            "btns": "Solicitud de proyecto"
+        },
+        "testimonial" : {
+            "title" : "Testimonial",
+            "subTitle" : "What people is saying about me",
+
+            "user1Name" : "Alana Tereza Rebeca Campos",
+            "user1Title" : "Copmputer engineer",
+            "user1Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+
+            "user2Name" : "Brenda Larissa Baptista",
+            "user2Title" : "Budget officer",
+            "user2Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+
+            "user3Name" : "Antonio Martin Theo",
+            "user3Title" : "Die maker",
+            "user3Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+            
+            "user4Name" : "Kaique Felipe Almada",
+            "user4Title" : "Economist",
+            "user4Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+            
+            "user5Name" : "Sérgio Emanuel Nogueira",
+            "user5Title" : "Sewing machine operator",
+            "user5Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+
+            "user6Name" : "Alícia Pietra Lima",
+            "user6Title" : "Plant scientist",
+            "user6Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+            
+            "user7Name" : "Valentina Sophie Drumond",
+            "user7Title" : "Software engineer",
+            "user7Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct."
+
+        },
+        "portfolio" : {
+            "title" : "Portfolio",
+            "subTitle" : "Portfolio",
+            "csharpProject" : "Proyecto C-Sharp",
+            "csharpProjectDes" : "Proyecto de microservicios de C-Sharp...",
+            "goLangProject" : "Proyecto GoLang",
+            "goLangProjectDes": "Proyecto de microservicios en GoLang...",
+            "pythonProject" : "Proyecto Python IoT",
+            "pythonProjectDes": "IOT y proyecto de ciencia de datos usando lenguaje Python.",
+            "androidProject" : "Proyecto Android",
+            "androidProjectDes": "Proyecto de una aplicación de termostato en Android usando lenguaje Java.",
+            "frontEndProject" : "Proyecto Front End",
+            "fronEndProjectDes": "Proyecto frontend usando HTML, CSS, React y algunas bibliotecas como boostrap...",
+            "prototypingProject" : "Proyecto de creación de prototipos",
+            "prototypingProjectDes": "Prototipando un sitio web y un proyecto de aplicación..."
+        },
+        "sayings" : {
+            "title" : "Sayings",
+            "writer1" : "Fiverr Clint",
+            "sayings1" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing.",
+            "writer2" : "Fiverr Clint",
+            "sayings2" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing.",
+            "writer3" : "Fiverr Clint",
+            "saying3" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing.",
+            "writer4" : "Fiverr Clint",
+            "saying4" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing.",
+            "writer5" : "Fiverr Clint",
+            "saying5" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing.",
+            "writer6" : "Fiverr Clint",
+            "saying6" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing."
+        },
+        "contact" : {
+            "title" : "Contácta me",
+            "description" : " Descrição contact es",
+            "description1" : "Hablemos de su sitio web. envíame un mensaje y me pondré en contacto contigo un día hábil.",
+            "description2" : "Trabajemos para crear tu proyecto desde cero o repararlo, eso llevará tu cerebro de soso a...",
+            "description3" : "Estoy disponible para el trabajo independiente. Conéctese conmigo por teléfono: +552198772-2151 o correo electrónico: sampeur4life1@gmail.com",
+            "contactEmail" : "Enviar un mensaje",
+            "contactWhatsapp" : "Enviar un mensaje en Whatsapp",
+            "requiredMessenger" : "Enviar un mensaje en Messenger"
+        },
+        "contactForm" : {
+            "title" : "¡Ponte en contacto!",
+            "selectedOption" : "-- Elija una opción --",
+            "optionFeedback" : "Enviar un comentario",
+            "optionResume": "Enviar currículum",
+            "optionAppDeveloper" : "Desarrollador de aplicaciones",
+            "optionAppDesign" : "Diseño de la aplicación",
+            "optionwebDeveloper" : "Desarrollador web",
+            "optionWebDesign" : "Diseño web",
+            "optionOther": "Otro",
+            "placeholderName" : "Nombre",
+            "placeholderSurname" : "Apellido",
+            "placeholderEmail" : "Correo electrónico",
+            "placeholderPhone" : "Teléfono",
+            "placeholderMessage" : "Mensaje",
+            "terms" : "He leído y estoy de acuerdo con los ",
+            "conditions" : "términos y condiciones.",
+            "requiredField" : "Campo Requerido",
+            "sumit" : "Sumito",
+            "reset" : "Restablecer",
+            "sendEmail" : "Enviar un correo electrónico"
+        },
+        "footer" : {
+            "description" : " Descrição footer es"
+        }       
+       
+    }
+
+}

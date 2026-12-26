@@ -1,0 +1,173 @@
+{
+    "translations": {
+        
+        "navbarMenu" :{
+            "home" : "Home",
+            "about" : "About",
+            "skills" : "Skills",
+            "experiences" : "Experiences",
+            "services" : "Services",
+            "portfolio" : "Portfolio",
+            "contact" : "Contact"
+        },
+        "menuLanguage" :{
+            "home" : "Home",
+            "language" : "Languages"
+        },
+        "home" : {
+            "hi" : "Hi, I'm",
+            "name" : "Samuel Louis",
+            "belief" : "believe in ",
+            "YESHUA": "YESHUA",
+            "bibleVerse" : "bible verse",
+            "follow" : "Follow me"
+        },
+        "spinner" : {
+            "welcome": "Hold on! All characters are being loaded"
+        },
+        "about" : {
+            "title" : "About me",
+            "subTitle" : "A little about myself:",
+            "descriptionP1" : "I am Samuel Louis. Previously, I worked at ",
+            "descriptionP2" : " as a Waiter/Bartender where I not only fulfilled bartending responsibilities, but also provided assistance to foreign clients due to my proficiency in various languages and communication skills. After three and a half years, I decided to pursue a different career path and began an internship at ",
+            "descriptionP3" : "However, with the onset of the COVID-19 pandemic, my plans took a different turn. Presently, I have completed my studies in software engineering and am in the final stages of my computer engineering program at ",
+            "descriptionP4" : "I am currently working as a full-stack developer at ",
+            "descriptionP5" : " In addition to my current role, I have experience in web design and application design through my involvement in various personal and social projects. I have also been working on both new and existing large-scale projects, utilizing technologies such as React.js, ASP.NET MVC, .NET CORE, and WEBAPI'S with Entity Framework, while adhering to the DDD and TDD architectural patterns. Thus, I am capable of designing and constructing websites from scratch. If you are interested in collaborating on a project, whether new or existing, please do not hesitate to reach out to me. I am confident that you will not be disappointed, ",
+            "descriptionP6" : "I believe in constantly honing my professional skills and staying up-to-date with new developments in the field. To learn more about me, ",
+            
+            "descriptionP7" : "I'm passionate in playing chess, ",
+            "subTitle2" : "What I do on my free time: ",
+            "moreAbout" : "More About Me",
+            "descriptionP8" : "I'm passionate in playing chess, hiking soccer, volley, read some books, hang out with some friends, study. I also read the bible, but not only in my free time.",
+            "hobbies" : " What are your favorite hobbies?",
+            "descriptionP9" : "I love to explore new cities, take photographs",
+           
+            "bigText1" : "Fullstack Developer",
+            "bigText2" : "UI / UX design",
+            "bigText3" : "Web Designer & Developer",
+            "bigText4" : "Delivering Quality Work",
+            "bigText5" : "I'm the cofunder of ",
+            "aboutMeBtn" : "Let's Talk",
+            "aboutMeCv" : "Download CV",
+            "aboutBtnCv" : " In English",
+            "contactBtn" : "Let's Talk",
+            "college" : "INFNET, Rio de Janeiro ",
+            "aboutMeCity" : "Rio de Janeiro",
+            "sampeurs" : "SAMPEUR'S",
+            "contact" : "Cantact me",
+            "mundivox" : "MUNDIVOX, a telecommunications company. ",
+            "marriott" : "Marriott Hotel ",
+            "telecall": "Telecall, a telecommunications company. "
+        },
+        "skills" : {
+            "title" : "Skills",
+            "subTitle" : "My skills & technical level",
+            "frontend" : "Frontend deleloper",
+            "backend" : "Backend deleloper",
+            "designer" : "Designer",
+            "languages" : "Languages",
+            "otherSkills" : "What I'm learning",
+            "newSkills" : "New Skills",
+            "creol" : "Creol",
+            "spanish" : "Spanish",
+            "french" : "French",
+            "english" : "English",
+            "portugues" : "Portugues",
+            "internet" : "Internet of Things",
+            "data" : " Data Science ",
+            "machine" : "Machine Learning"
+        },
+        "experiences" : {
+            "title" : "Experiences",
+            "subTitle" : "Experiences",
+            "designer" : "Web designer and developer",
+            "frontend" : "Developing the frontend",
+            "backend" : "Developing the backend",
+            "barman" : "Waiter/Barman",
+            "professionalHistory" : "PROFESSIONAL HISTORY",
+            "academicAducation" : "ACADEMIC TRAINING",
+            "marriottHotel" : "Marriott Olympic Park Hotel - Bartender",
+            "marriottHotelDate" : "(06/2016 to 11/2019 - 11/2020 to )",
+            "mundivox" : "MUNDIVOX - Internship",
+            "mundivoxDate" : "(02/2020 to 04/2020)",
+            "sheraton" : "Sheraton Grand Rio/Marriott - Attendant",
+            "sheratonDate" : "11/2020 to 03/2021",
+            "telecall" : "Telecall - Full Stack Developer",
+            "telecallDate" : "Today",
+            "windsorSchool" : "Windsor School - Bartender",
+            "windsorSchoolDate" : "2016",
+            "levelingCourses" : "Computing Leveling Courses - Udemy",
+            "levelingCoursesDate" : "In my spare time",
+            "computerEngineering" : "Software/Computer Engineering - Instituto INFNET",
+            "computerEngineeringDate" : "(07/2016 to today)"
+        },
+        "services" : {
+            "description" : "description services",
+            "subtitle" : "Let's build something great...",
+            "letTalk": "Let's build something great...",
+            "webDeveloper": "I can build your website or modifying, updating your existing websites according to your needs or your specifications. I can also Including its layout of websites, as well as frameworks used to deliver the content that will be displayed on your site.",
+            "webDesign": "I can help you ideate, define the exate  solutions to accurate hi-fi wireframes design, mockups, usability, function, and even branding and marketing. Create the website's flow and structure. Render minimally viable for your website. or make your existing website look good with intuitive design for visitors to navigate easily.",
+            "appDeveloper": "I can help you ideate from scratch or modifying, updating your existing App according to your needs. Make stylistic choices from colors to fonts also use designers base choices on user research and feedback from my experiences to make your app looks nice and is easy to use.",
+            "appDesign": "I can help you ideate, define the exate  solutions to accurate hi-fi wireframes design, mockups, usability, function, and even branding and marketing. Create the smartphones and tablets' flow and structure. Render minimally viable for your App. or make your existing App look good with intuitive design for visitors to navigate easily.",
+            "titleWebdeveloper" : "Web Developper",
+            "titleWebDesign" : "Web Designer",
+            "titleAppDeveloper" : "App Developer",
+            "titleAppDesign" : "App Design",
+            "btns": "Project request"
+
+        },
+        "portfolio" : {
+            "title" : "Portfolio",
+            "subTitle" : "Portfolio",
+            "csharpProject" : "C-Sharp Project",
+             "csharpProjectDes" : "C-Sharp Microservices Project...",
+             "goLangProject" : "GoLang Project",
+             "goLangProjectDes" : "A microservices project in GoLang...",
+             "pythonProject" : "Python IoT Project",
+             "pythonProjectDes" : "IOT and data science project using Python language.",
+             "androidProject" : "Android Project",
+             "androidProjectDes" : "Project of earthquake app on Android using Java language.",
+             "frontEndProject" : "Front End Project",
+             "fronEndProjectDes" : "Frontend project using HTML, CSS, React and some libraries like boostrap...",
+             "prototypingProject" : "Prototyping Project",
+             "prototypingProjectDes" : "Prototyping a website and an application project..."
+        },
+        "contact" : {
+            "title" : "Contact me",
+            "description" : "I'd like to hear from you ",
+            "description1" : "Let't talk about your project.\n send me a message and I will be in touch with you one business day.",
+            "description2" : "Let's talk about your project, I can create it from scratch or renew it, that will take your brand from bland to...",
+            "description3" : "I am available for freelance work. Connect with me via phone: +552198772-2151 or email: sampeur4life1@gmail.com",
+            "contactEmail" : "Send a Message",
+            "contactWhatsapp" : "Send a Message on Whatsapp",
+            "requiredMessenger" : "Send a Message on Messenger"
+        },
+        "contactForm" : {
+            "title" : "Get in touch!",
+            "selectedOption" : "-- Please choose an option --",
+            "optionFeedback" : "Send a Feedback",
+            "optionResume" : "Send Resume",
+            "optionAppDeveloper" : "App Developer",
+            "optionAppDesign" : "App Design",
+            "optionwebDeveloper" : "Web Developer",
+            "optionWebDesign" : "Web Design",
+            "optionOther" : "Other",
+            "placeholderName" : "Name",
+            "placeholderSurname" : "Surname",
+            "placeholderEmail" : "Email",
+            "placeholderPhone" : "Phone",
+            "placeholderMessage" : "Message",
+            "terms" : "I have read and agreed with the ",
+            "conditions" : "terms and conditions.",
+            "requiredField" : "Required Field",
+            "sumit" : "Sumit",
+            "reset" : "Reset",
+            "sendEmail" : "Send an Email",
+            "success": "Form successfully submitted",
+            "error": "Error, when sending.\nTry again later"
+        },
+        "footer" : {
+            "description" : " description footer"
+        }     
+    }
+}

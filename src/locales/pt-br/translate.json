@@ -1,0 +1,227 @@
+{
+    "translations": {
+        
+        "navbarMenu" :{
+            "home" : "Home",
+            "about" : "Sobre",
+            "skills" : "Habilidades",
+            "experiences" : "Experiençias",
+            "services" : "Serviços",
+            "portfolio" : "Portfolio",
+            "contact" : "Contacto"
+        },
+        "menuLanguage" :{
+            "home" : "Home",
+            "language" : "Línguas"
+        },
+        "home" : {
+            "hi" : "Olá, Sou",
+            "name" : "Samuel Louis",
+            "belief" : "Creio em ",
+            "YESHUA": "YESHUA",
+            "bibleVerse" : "bible verse",
+            "follow" : "Me siga"
+        },
+        "spinner" : {
+            "welcome": "Aguarde! Todos os caracteres estão sendo carregados"
+        },
+        "about" : {
+            "title" : "Sobre mim",
+            "subTitle" : "Um pouco sobre mim:",
+            "descriptionP1" : "Eu sou Samuel Louis. Anteriormente, trabalhei no ",
+            "descriptionP2" : " como Garçom/Bartender, onde não apenas cumpria as responsabilidades de bartender, mas também prestava assistência a clientes estrangeiros devido à minha proficiência em vários idiomas e habilidades de comunicação. Depois de três anos e meio, decidi seguir uma carreira diferente e comecei um estágio na ",
+            "descriptionP3" : " Porém, com o início da pandemia de COVID-19, meus planos tomaram outro rumo. Atualmente, concluí meus estudos em engenharia de software e estou nos estágios finais de engenharia da computação na ",
+            "descriptionP4" : " Atualmente trabalho como desenvolvedor full-stack na ",
+            "descriptionP5" : " Além da minha função atual, tenho experiência em web design e design de aplicativos através do meu envolvimento em vários projetos pessoais e sociais. Também tenho trabalhado em projetos de larga escala novos e existentes, utilizando tecnologias como React.js, ASP.NET MVC, .NET CORE e WEBAPI'S com Entity Framework, enquanto aderi aos padrões de arquitetura DDD e TDD. Assim, sou capaz de projetar e construir sites do zero. Se você estiver interessado em colaborar em um projeto, seja novo ou existente, não hesite em entrar em contato comigo. Estou confiante de que você não ficará desapontado, ",
+            "descriptionP6" : " Acredito em aprimorar constantemente minhas habilidades profissionais e estar atualizado com os novos desenvolvimentos na área. Para saber mais sobre mim, ",
+            "moreAboutme": "Descubra mais sobre me ",
+            "showMore": "Show more",
+
+            "descriptionP7" : "Sou apaixonado por jogar xadrez, ",
+            "subTitle2" : "O que faço no meu tempo livre: ",
+            "moreAbout" : "Mais sobre mim: ",
+            "descriptionP8" : "Sou apaixonado por jogar xadrez, caminhar futebol, vôlei, ler alguns livros, sair com alguns amigos, estudar. Também leio a bíblia, mas não apenas no meu tempo livre. ",
+            "hobbies" : "Quais são seus hobbies favoritos? ",
+            "descriptionP9" : "Adoro explorar novas cidades, tirar fotografias ",
+            "descriptionP10" : "trabalho numa equipe eu faço parte, desenvolvemos novos aplicativos e tambem fazer manutenção nos antigos ",
+            "descriptionP11" : "During the warmer months i enjoy traveling to some great downhil mountain biking location or finding a remote lake somewhere new for kayasking. Although the majority of the year you will find me behind a computer screen i am a possionate gamer which has a huge impact on the start on my carreer, but that's a story for anothe time.",
+            "descriptionP12" : "Throughout the year I've worked for places that feel the need to constantly burmount their employees with request and riddiculious timelines. Having been put through some bad experiences in my past. I've also had some great ones thar allowed me to work with some amazing people who have played hey roles in my carrer. I have worked very had to get where I am today, but i'm just as passionate about where my carrer is loading me. The Challenges that I deal with on a day-to-day basts I find meaningful and rewarding. I honestly love what i do and i will do whatever it takes to further my carreer.",
+
+            "bigText1" : "Desenvolvedor Fullstack",
+            "bigText2" : "Design de UI/UX",
+            "bigText3" : "Web Designer e Desenvolvedor",
+            "bigText4" : "Oferecendo um trabalho de qualidade ",
+            "bigText5" : "Sou co-financiador de ",
+            "aboutMeBtn" : "Let's Talk",
+            "aboutMeCv" : "Baixar CV",
+            "aboutBtnCv" : " Em Português",
+            "contactBtn" : "Me Contacta",
+            "college" : "INFNET, Rio de Janeiro.",
+            "aboutMeCity" : "Rio de Janeiro",
+            "sampeurs" : "SAMPEUR'S",
+            "contact" : "Me Contacta.",
+            "mundivox" : "MUNDIVOX, uma empresa de telecomunicações. ",
+            "marriott" : "Marriott Hotel ",
+            "telecall" : "Telecall, uma empresa de telecomunicações. "
+
+        },
+        "skills" : {
+            "title" : "Habilidades",
+            "subTitle" : "Minhas habilidades e nível técnico",
+            "frontend" : "Desenvolvedor front-end",
+            "backend" : "Desenvolvedor back-end",
+            "designer" : "Designer",
+            "languages" : "Idiomas",
+            "otherSkills" : "Aprendendo",
+            "newSkills" : "Novas habilidades",
+            "creol" : "Crioulo",
+            "spanish" : "Espanhol",
+            "french" : "Francês",
+            "english" : "Inglês",
+            "portugues" : "Português",
+            "internet" : "Internet de las Cosas",
+            "data" : "Ciência de dados",
+            "machine" : "Aprendizado de máquina"
+        },
+        "experiences" : {
+            "title" : "Experiências",
+            "subTitle" : "Experiences",
+            "designer" : "Web designer & developer",
+            "frontend" : "Desenvolvedor front-end",
+            "backend" : "Desenvolvedor back-end",
+            "barman" : "Garçom/Barman",
+            "profissionalHistory" : "HISTÓRICO PROFISSIONAL",
+            "academicAducation" : "FORMAÇÃO ACADÊMICA",
+            "marriottHotel" : "Hotel Marriott Parque Olímpico - Barman",
+            "marriottHotelDate" : "(06/2016 até 11/2019 - 11/2020 até )",
+            "mundivox" : "MUNDIVOX - Estágio",
+            "mundivoxDate" : "(02/2020 até 04/2020)",
+            "sheraton" : "Sheraton Grand Rio/Marriott - Atendente",
+            "sheratonDate" : "11/2020 até 03/2021",
+            "telecall" : "Telecall - Full Stack Developer",
+            "telecallDate" : "Hoje",
+            "windsorSchool" : "Escolar Windsor - Barman",
+            "windsorSchoolDate" : "2016",
+            "levelingCourses" : "Cursos de nivelamento de computação - Udemy",
+            "levelingCoursesDate" : "Nos tempos livre",
+            "infnet" : "Engenharia Software/Computação - Instituto INFNET",
+            "infnetDate" : "(07/2016 até hoje)"
+        },
+        "services" : {
+            "title" : "Services",
+            "subtitle" : "Vamos construir algo ótimo...",
+            "letTalk": "Vamos construir algo ótimo...",
+            "webDeveloper": "Posso construir ou modificar seu site, atualizando seus sites existentes de acordo com suas necessidades ou suas especificações. Também posso incluir seu layout de sites, bem como frameworks usados ​​para entregar o conteúdo que será exibido em seu site .",
+            "webDesign": "Posso ajudá-lo a idealizar, definir as soluções exatas para design preciso de wireframes de alta fidelidade, maquetes, usabilidade, função e até branding e marketing. Crie o fluxo e a estrutura do site. Renderize minimamente viável para o seu site. ou faça com que seu site existente tenha uma boa aparência com um design intuitivo para que os visitantes naveguem facilmente.",
+            "appDeveloper": "Posso ajudá-lo a idealizar do zero ou modificar, atualizando seu aplicativo existente de acordo com suas necessidades. Faça escolhas estilísticas de cores a fontes e use as escolhas de designers com base em pesquisas de usuários e feedback de minhas experiências para tornar seu aplicativo bonito e é fácil de usar.",
+            "appDesign": "Posso ajudá-lo a idealizar, definir as soluções exatas para design preciso de wireframes de alta fidelidade, maquetes, usabilidade, função e até branding e marketing. Crie o fluxo e a estrutura dos smartphones e tablets. Renderize minimamente viável para o seu ou faça com que seu aplicativo existente tenha uma boa aparência com um design intuitivo para que os visitantes naveguem facilmente.",
+            "titleWebdeveloper" : "Desenvolvedor Web",
+            "titleWebDesign" : "Web Designer",
+            "titleAppDeveloper" : "Desenvolvedor de App",
+            "titleAppDesign" : "Design de aplicativo",
+            "btns": "Solicitação de projeto"
+        },
+        "testimonial" : {
+            "title" : "Testimonial",
+            "subTitle" : "What people is saying about me",
+
+            "user1Name" : "Alana Tereza Rebeca Campos",
+            "user1Title" : "Copmputer engineer",
+            "user1Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+
+            "user2Name" : "Brenda Larissa Baptista",
+            "user2Title" : "Budget officer",
+            "user2Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+
+            "user3Name" : "Antonio Martin Theo",
+            "user3Title" : "Die maker",
+            "user3Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+            
+            "user4Name" : "Kaique Felipe Almada",
+            "user4Title" : "Economist",
+            "user4Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+            
+            "user5Name" : "Sérgio Emanuel Nogueira",
+            "user5Title" : "Sewing machine operator",
+            "user5Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+
+            "user6Name" : "Alícia Pietra Lima",
+            "user6Title" : "Plant scientist",
+            "user6Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct.",
+            
+            "user7Name" : "Valentina Sophie Drumond",
+            "user7Title" : "Software engineer",
+            "user7Description" : "Unpleasant astonished an diminution up partiality. Noisy an their of meant. Death means up civil do an offer wound of. Called square an in afraid direct."
+
+        },
+        "portfolio" : {
+            "title" : "Portfolio",
+            "subTitle" : "Portfolio",
+            "csharpProject" : "Projeto em C-Sharp",
+            "csharpProjectDes" : "Projeto de microserviços em C-Sharp... ",
+            "goLangProject" : "Projeto em GoLang",
+            "goLangProjectDes" : "Projeto de microserviços em GoLang...",
+            "pythonProject" : "Projeto IOT em Python",
+            "pythonProjectDes" : "Projeto IOT e data science usando linguagem Python.",
+            "androidProject" : "Projeto em Android",
+            "androidProjectDes" : "Projeto de um app de teremoto em Android usando linguagem Java.",
+            "fronEndProject" : "Projeto de Front-end",
+            "fronEndProjectDes" : "Projeto de Front-end usando HTML, CSS, React e bibliotecas como boostrap...",
+            "prototypingProject" : "Projeto prototipagem",
+            "prototypingProjectDes" : "Projeto prototipagem de um site e um aplicativo..."
+
+        },
+        "sayings" : {
+            "title" : "Sayings",
+            "writer1" : "Fiverr Clint",
+            "sayings1" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing.",
+            "writer2" : "Fiverr Clint",
+            "sayings2" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing.",
+            "writer3" : "Fiverr Clint",
+            "saying3" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing.",
+            "writer4" : "Fiverr Clint",
+            "saying4" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing.",
+            "writer5" : "Fiverr Clint",
+            "saying5" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing.",
+            "writer6" : "Fiverr Clint",
+            "saying6" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the Lorem Ipsum is simply dummy text. Lorem Ipsum is simply dummy text of the printing."
+        },
+        "contact" : {
+            "title" : "Contato",
+            "description" : "Vamos falar sobre o seu projeto",
+            "description1" : "Vamos falar sobre o seu projeto.\n Envie-me uma mensagem e entrarei em contato com você em um dia útil.",
+            "description2" : "Vamos falar sobre o seu projeto, eu posso criá-lo do zero ou renová-lo, que vai levar sua marca de brand a...",
+            "description3" : "Estou disponível para trabalho autônomo. Conecte-se comigo por telefone: +552198772-2151 ou e-mail: sampeur4life1@gmail.com",
+            "contactEmail" : "Envie uma mensagem",
+            "contactWhatsapp" : "Envie uma mensagem no Whatsapp",
+            "requiredMessenger" : "Envie uma mensagem no Messenger"
+        },
+        "contactForm" : {
+            "title" : "Pode também escolher um assunto específico",
+            "selectedOption" : "-- Por favor, escolha uma opção --",
+            "optionFeedback" : "Enviar um feedback",
+            "optionResume": "Enviar currículo",
+            "optionAppDeveloper" : "Desenvolvedor de aplicativos",
+            "optionAppDesign" : "Design de aplicativo",
+            "optionwebDeveloper" : "Desenvolvedor Web",
+            "optionWebDesign" : "Web Design",
+            "optionOther" : "Outros",
+            "placeholderName" : "Nome",
+            "placeholderSurname" : "Sobrenome",
+            "placeholderEmail" : "E-mail",
+            "placeholderPhone" : "Telefone",
+            "placeholderMessage" : "Mensagem",
+            "terms" : "Li e concordo com os ",
+            "conditions" : "termos e condições.",
+            "requiredField" : "Campo obrigatório",
+            "sumit" : "Sumit",
+            "reset" : "Reset",
+            "sendEmail" : "Enviar um email",
+            "success": "Formulário enviado com sucesso",
+            "error": "Error, ao enviar.\nTentar mais tarde"
+        },
+        "footer" : {
+            "description" : "description rodapé"
+        }
+    }
+}

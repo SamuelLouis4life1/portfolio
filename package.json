@@ -1,0 +1,65 @@
+{
+  "homepage": "http://samuel.louis.github.io/portfolio",
+  "name": "portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@emailjs/browser": "^3.7.0",
+    "@mui/material": "^5.8.6",
+    "@mui/styled-engine-sc": "^5.8.0",
+    "@testing-library/jest-dom": "^5.16.4",
+    "@testing-library/react": "^13.3.0",
+    "@testing-library/user-event": "^13.5.0",
+    "i18next": "^21.8.13",
+    "i18next-browser-languagedetector": "^6.1.4",
+    "i18next-xhr-backend": "^3.2.2",
+    "re-carousel": "^2.4.0",
+    "react": "^18.2.0",
+    "react-back-to-top-button": "^0.0.14",
+    "react-bootstrap": "^2.4.0",
+    "react-dom": "^18.2.0",
+    "react-i18next": "^11.17.4",
+    "react-icons": "^4.4.0",
+    "react-input-mask": "^2.0.4",
+    "react-materialize": "^3.10.0",
+    "react-responsive-carousel": "^3.2.23",
+    "react-router-dom": "^6.3.0",
+    "react-router-hash-link": "^2.4.3",
+    "react-scripts": "5.0.1",
+    "react-tsparticles": "^2.3.3",
+    "react-typist": "^2.0.5",
+    "styled-components": "^5.3.5",
+    "sweetalert2": "^11.5.2",
+    "tsparticles": "^2.3.4",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "gh-pages": "^4.0.0"
+  }
+}

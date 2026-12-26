@@ -1,0 +1,116 @@
+1) https://reactrouter.com/docs/en/v6/getting-started/installation
+
+2)  navbar
+    https://codesandbox.io/s/responsive-nav-bar-kztfy
+    https://codesandbox.io/s/qp7o7
+    https://fireship.io/lessons/css-responsive-icon-navbar/
+
+3) Button
+    https://hgleyder.github.io/react-animated-button/#animatedbutton
+    https://www.npmjs.com/package/react-animated-buttons
+    https://webdeasy.de/en/top-css-buttons-en/
+    https://freefrontend.com/css-buttons/
+        https://codepen.io/joshuaward/pen/aQXLPa
+        https://codepen.io/Mahmood_bagheri/pen/YzqNqEb
+        https://codepen.io/akshaycodes/pen/XyoVEp
+        https://codepen.io/ajerez/pen/XmbQXQ/
+
+4)  material ui
+    https://mui.com/material-ui/react-button/
+
+5)  slide down button
+    https://codepen.io/joshuaward/pen/XWbyJVV
+
+6)  loading page
+    https://fxground.com/fx/css-loaders-vol-1/
+    https://codepen.io/tag/loading?cursor=ZD0xJm89MCZwPTM=
+    https://codepen.io/jkantner/pen/Yzaxqzy
+    https://stackabuse.com/how-to-create-a-loading-animation-in-react-from-scratch/
+    https://codesandbox.io/s/mqx0ql55qp
+    http://htmlburger.com/sample-parser?file=https://gitlab.com/fxground/effects/raw/master/page-loading/css-loaders/loaders-1/src/assets/css/_module.loader.css
+
+7)  animated scroll
+    https://oieduardorabelo.medium.com/anima%C3%A7%C3%B5es-de-scroll-em-react-521cc44e9d59
+
+8)  Cards
+    https://codepen.io/codingtuting/pen/XWrBgQz
+    https://codepen.io/andyfought/pen/XWKJJwB
+    https://codepen.io/corvus-007/pen/bGbgPWe
+    https://codepen.io/Jhonierpc/pen/MWgBJpy
+    https://codepen.io/cobra_winfrey/pen/dKMpzO
+    https://codepen.io/Maza-designDev/pen/KKdmyGb
+    https://freefrontend.com/css-cards/
+
+9)  Type writer
+    https://codesandbox.io/s/react-text-typing-effect-in-infinite-loop-hooks-rycur?file=/src/index.js:0-120
+    https://www.npmjs.com/package/react-typist
+
+    https://codesandbox.io/s/react-simple-typewriter-uj8ix?fontsize=14&hidenavigation=1&theme=dark&file=/src/App.tsx
+    https://github.com/awran5/react-simple-typewriter
+
+    https://codesandbox.io/s/xp1z8
+    https://codesandbox.io/s/dseb3z
+    https://www.npmjs.com/package/typewriter-effect
+    https://codesandbox.io/s/react-typewriter-effect-rdis2
+    https://bestofreactjs.com/repo/kevoese-react-typewriter-effect-react-ui-animation
+
+10) Github para Dataset 
+    https://github.com/nagualcode/crisp-dm-infnet/edit/main/README.md
+    https://github.com/rezazad68/BCDU-Net   cancer detection
+    https://github.com/topics/cancer-detection
+    https://www.youtube.com/watch?v=957fQCm5aDo
+    https://www.youtube.com/watch?v=7MceDfpnP8k
+    https://www.youtube.com/watch?v=NSSOyhJBmWY
+    https://github.com/gscdit/Breast-Cancer-Detection
+
+    
+11) Flip card
+    https://reactjsexample.com/react-flipping-card-with-tutorial/
+    https://reactjsexample.com/animated-product-card-with-the-help-of-react-and-scss/
+    https://reactjsexample.com/flipping-cards-for-your-react-projects/
+
+    https://stackoverflow.com/questions/66216183/how-to-map-data-into-cards-react-js
+    https://codesandbox.io/s/y3n12lmnnx?file=/src/data.js
+    https://codesandbox.io/s/pq9n3
+
+
+9)  Já ta pago samuel.louis31@yahoo.fr
+    https://freefrontend.com/css-toggle-menus/
+    https://codesandbox.io/s/30ol8kqj9q?file=/src/components/Header.js
+    https://devooti.com/create-a-responsive-navbar-using-reactjs/
+    https://codesandbox.io/s/zl6wlk253?file=/src/HiddenBox.js
+    https://codesandbox.io/s/rxkoz?file=/src/App.js:350-419
+    https://codesandbox.io/s/vyx6zjkmy3?file=/src/components/Panel.js
+
+    
+    
+    
+10) https://www.npmjs.com/package/react-multi-carousel
+    https://www.newline.co/@andreeamaco/how-to-use-react-onclick-events-in-class-and-functional-components--fb63a01e
+    https://www.moritz-petersen.de/en#projects
+
+11) Modal
+    https://react.school/ui/modal
+
+https://webflow.com/blog/design-portfolio-examples
+
+
+
+
+
+
+antes, não pensei que existia anjos na terra, mas qdo te ver e começamos a falar percebi q tava engano pq tem sim, anjos na terra.
+aí disse para me vou querer um anjo para me... mas enfim... 
+
+feliz aniversario,
+
+to te desejando somente 3 coisas que englobam muitas coisas
+
+1) saude e 
+
+2)  objetivo
+    disciplina
+    determinaçao, assim vc consegue realizar qualquer sonho seu
+
+3 senso de disernimento para poder fazer bom escolhas na vida includive de poder escolher alguém bom na vida,
+se for um anjo como vc é, melhor ainda... 
